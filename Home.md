@@ -1,8 +1,8 @@
-Welcome to the Odd_Cris wiki!
+Welcome to the Thiscord wiki!
 
-# Odd_Cris Design Documents
+# Thiscord Design Documents
 
-[Odd_Cris Live](https://github.com/hongchris96/Odd_Cris/wiki/)
+[Thiscord Live](https://github.com/hongchris96/Thiscord/wiki/)
 
-* [MVP List](https://github.com/hongchris96/Odd_Cris/wiki/MVP-List)
-* [Schema](https://github.com/hongchris96/Odd_Cris/wiki/Schema)
+* [MVP List](https://github.com/hongchris96/Thiscord/wiki/MVP-List)
+* [Schema](https://github.com/hongchris96/Thiscord/wiki/Schema)
