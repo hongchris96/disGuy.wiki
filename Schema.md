@@ -54,3 +54,17 @@
 | `created_at`   | datetime | not null              |   |   |
 | `updated_at`   | datetime | not null              |   |   |
 
+# `server_members`
+
+| column name  | datatype | details                   |   |   |
+|--------------|----------|---------------------------|---|---|
+| `id`         | integer  | not null, primary key     |   |   |
+| `server_id`  | integer  | not null, indexed, unique |   |   |
+| `member_id`  | integer  | not null, indexed, unique |   |   |
+| `created_at` | datetime | not null                  |   |   |
+| `updated_at` | datetime | not null                  |   |   |
+
+* `server_id` references `servers`
+* `member_id` references `users`
+* index on `[:server_id, :member_id], unique: true`
+
