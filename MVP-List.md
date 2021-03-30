@@ -1,6 +1,6 @@
 # MVP List
 
-Thiscord, a Discord clone, is a communication platform with the purpose of creating communities that allows text messaging and digital distribution in private messages or in servers.
+disGuy, a Discord clone, is a communication platform with the purpose of creating communities that allows text messaging and digital distribution in private messages or in servers.
 
 ### 1. Hosting on Heroku (04/05/2021)
 ### 2. New account creation, login, and guest/demo login (04/06/2021, 2 days)
