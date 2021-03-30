@@ -82,4 +82,20 @@
 * `user_id` references `users`
 * index on `[:text_channel_id, :user_id], unique: true`
 
+# `direct_message_users`
+
+| column name  | datatype | details                   |   |   |
+|--------------|----------|---------------------------|---|---|
+| `id`         | integer  | not null, primary key     |   |   |
+| `chat_id`    | integer  | not null, indexed, unique |   |   |
+| `user1_id`   | integer  | not null, indexed         |   |   |
+| `user2_id`   | integer  | not null, indexed         |   |   |
+| `created_at` | datetime | not null                  |   |   |
+| `updated_at` | datetime | not null                  |   |   |
+
+* `chat_id` references `direct_messages`
+* `user1_id` references `users`
+* `user2_id` references `users`
+* index on `chat_id, unique: true`
+* index on `[:user1_id, :user2_id], unique: true`
 
