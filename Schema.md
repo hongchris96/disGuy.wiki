@@ -56,13 +56,13 @@
 
 # `server_members`
 
-| column name  | datatype | details                   |   |   |
-|--------------|----------|---------------------------|---|---|
-| `id`         | integer  | not null, primary key     |   |   |
-| `server_id`  | integer  | not null, indexed, unique |   |   |
-| `member_id`  | integer  | not null, indexed, unique |   |   |
-| `created_at` | datetime | not null                  |   |   |
-| `updated_at` | datetime | not null                  |   |   |
+| column name  | datatype | details               |   |   |
+|--------------|----------|-----------------------|---|---|
+| `id`         | integer  | not null, primary key |   |   |
+| `server_id`  | integer  | not null, indexed     |   |   |
+| `member_id`  | integer  | not null, indexed     |   |   |
+| `created_at` | datetime | not null              |   |   |
+| `updated_at` | datetime | not null              |   |   |
 
 * `server_id` references `servers`
 * `member_id` references `users`
@@ -70,13 +70,13 @@
 
 # `text_channel_users`
 
-| column name       | datatype | details                   |   |   |
-|-------------------|----------|---------------------------|---|---|
-| `id`              | integer  | not null, primary key     |   |   |
-| `text_channel_id` | integer  | not null, indexed, unique |   |   |
-| `user_id`         | integer  | not null, indexed, unique |   |   |
-| `created_at`      | datetime | not null                  |   |   |
-| `updated_at`      | datetime | not null                  |   |   |
+| column name       | datatype | details               |   |   |
+|-------------------|----------|-----------------------|---|---|
+| `id`              | integer  | not null, primary key |   |   |
+| `text_channel_id` | integer  | not null, indexed     |   |   |
+| `user_id`         | integer  | not null, indexed     |   |   |
+| `created_at`      | datetime | not null              |   |   |
+| `updated_at`      | datetime | not null              |   |   |
 
 * `text_channel_id` references `text_channels`
 * `user_id` references `users`
