@@ -1,8 +1,8 @@
-Welcome to the Thiscord wiki!
+Welcome to the disGuy wiki!
 
-# Thiscord Design Documents
+# disGuy Design Documents
 
-[Thiscord Live](https://github.com/hongchris96/Thiscord/wiki/)
+[disGuy Live](https://github.com/hongchris96/disGuy/wiki/)
 
-* [MVP List](https://github.com/hongchris96/Thiscord/wiki/MVP-List)
-* [Schema](https://github.com/hongchris96/Thiscord/wiki/Schema)
+* [MVP List](https://github.com/hongchris96/disGuy/wiki/MVP-List)
+* [Schema](https://github.com/hongchris96/disGuy/wiki/Schema)
