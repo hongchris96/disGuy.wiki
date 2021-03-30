@@ -4,5 +4,5 @@ Welcome to the Odd-Cris wiki!
 
 [Odd-Cris Live](https://github.com/hongchris96/Odd-Cris/wiki/)
 
-* [MVP List](https://github.com/hongchris96/Odd-Cris/wiki/Home/_edit)
+* [MVP List](https://github.com/hongchris96/Odd-Cris/wiki/MVP-List)
 * [Schema](https://github.com/hongchris96/Odd-Cris/wiki/Schema)
