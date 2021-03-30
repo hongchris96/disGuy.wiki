@@ -30,3 +30,16 @@
 * index on `host_id, unique: true`
 * index on `cohost_id`
 
+# `text_channels`
+
+| column name         | datatype | details                   |   |   |
+|---------------------|----------|---------------------------|---|---|
+| `id`                | integer  | not null, primary key     |   |   |
+| `text_channel_name` | string   | not null, indexed, unique |   |   |
+| `server_id`         | integer  | not null, indexed, unique |   |   |
+| `created_at`        | datetime | not null                  |   |   |
+| `updated_at`        | datetime | not null                  |   |   |
+
+* `server_id` references `servers`
+* index on `text_channel_name, unique: true`
+* index on `server_id, unique: true`
