@@ -13,3 +13,20 @@
 * index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
+
+# `servers`
+
+| column name   | datatype | details                   |   |   |
+|---------------|----------|---------------------------|---|---|
+| `id`          | integer  | not null, primary key     |   |   |
+| `server_name` | string   | not null, indexed, unique |   |   |
+| `host_id`     | integer  | not null, indexed, unique |   |   |
+| `cohost_id`   | integer  | indexed                   |   |   |
+| `created_at`  | datetime | not null                  |   |   |
+| `updated_at`  | datetime | not null                  |   |   |
+
+* `host_id` and `cohost_id` references `users`
+* index on `server_name, unique: true`
+* index on `host_id, unique: true`
+* index on `cohost_id`
+
