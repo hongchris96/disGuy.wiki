@@ -43,3 +43,14 @@
 * `server_id` references `servers`
 * index on `text_channel_name, unique: true`
 * index on `server_id, unique: true`
+
+# `direct_messages`
+
+| column name    | datatype | details               |   |   |
+|----------------|----------|-----------------------|---|---|
+| `id`           | integer  | not null, primary key |   |   |
+| `chat-content` | text     | not null              |   |   |
+| `private`      | boolean  | not null              |   |   |
+| `created_at`   | datetime | not null              |   |   |
+| `updated_at`   | datetime | not null              |   |   |
+
