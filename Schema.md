@@ -20,14 +20,13 @@
 |---------------|----------|---------------------------|
 | `id`          | integer  | not null, primary key     |
 | `server_name` | string   | not null, indexed, unique |
-| `host_id`     | integer  | not null, indexed, unique |
+| `host_id`     | integer  | not null, indexed         |
 | `cohost_id`   | integer  | indexed                   |
 | `created_at`  | datetime | not null                  |
 | `updated_at`  | datetime | not null                  |
 
 * `host_id` and `cohost_id` references `users`
-* index on `server_name, unique: true`
-* index on `host_id, unique: true`
+* index on `[:server_name, :host_id], unique: true`
 * index on `cohost_id`
 
 # `text_channels`
@@ -35,24 +34,62 @@
 | column name         | datatype | details                   |
 |---------------------|----------|---------------------------|
 | `id`                | integer  | not null, primary key     |
-| `text_channel_name` | string   | not null, indexed, unique |
-| `server_id`         | integer  | not null, indexed, unique |
+| `text_channel_name` | string   | not null, indexed         |
+| `server_id`         | integer  | not null, indexed         |
 | `created_at`        | datetime | not null                  |
 | `updated_at`        | datetime | not null                  |
 
 * `server_id` references `servers`
-* index on `text_channel_name, unique: true`
-* index on `server_id, unique: true`
+* index on `[:text_channel_name, server_id], unique: true`
+
+# `text_channel_messages`
+
+| column name    | datatype | details                   |
+|----------------|----------|---------------------------|
+| `id`           | integer  | not null, primary key     |
+| `author_id`    | integer  | not null, indexed         |
+| `channel_id`   | integer  | not null, indexed         |
+| `chat-content` | text     | not null, indexed         |
+| `created_at`   | datetime | not null                  |
+| `updated_at`   | datetime | not null                  |
+
+* `author_id` references `users`
+* `channel_id` references `text_channels`
+* index on `author_id`
+* index on `channel_id`
+* index on `chat-content`
+
+# `direct_message_channels`
+
+| column name  | datatype | details                   |
+|--------------|----------|---------------------------|
+| `id`         | integer  | not null, primary key     |
+| `user1_id`   | integer  | not null, indexed         |
+| `user2_id`   | integer  | not null, indexed         |
+| `created_at` | datetime | not null                  |
+| `updated_at` | datetime | not null                  |
+
+* `user1_id` references `users`
+* `user2_id` references `users`
+* index on `[:user1_id, :user2_id], unique: true`
 
 # `direct_messages`
 
-| column name    | datatype | details               |
-|----------------|----------|-----------------------|
-| `id`           | integer  | not null, primary key |
-| `chat-content` | text     | not null              |
-| `private`      | boolean  | not null              |
-| `created_at`   | datetime | not null              |
-| `updated_at`   | datetime | not null              |
+| column name    | datatype | details                   |
+|----------------|----------|---------------------------|
+| `id`           | integer  | not null, primary key     |
+| `author_id`    | integer  | not null, indexed         |
+| `channel_id`   | integer  | not null, indexed         |
+| `chat-content` | text     | not null, indexed         |
+| `private`      | boolean  | not null                  |
+| `created_at`   | datetime | not null                  |
+| `updated_at`   | datetime | not null                  |
+
+* `author_id` references `users`
+* `channel_id` references `direct_message_channels`
+* index on `author_id`
+* index on `channel_id`
+* index on `chat-content`
 
 # `server_members`
 
@@ -82,20 +119,5 @@
 * `user_id` references `users`
 * index on `[:text_channel_id, :user_id], unique: true`
 
-# `direct_message_users`
 
-| column name  | datatype | details                   |
-|--------------|----------|---------------------------|
-| `id`         | integer  | not null, primary key     |
-| `chat_id`    | integer  | not null, indexed, unique |
-| `user1_id`   | integer  | not null, indexed         |
-| `user2_id`   | integer  | not null, indexed         |
-| `created_at` | datetime | not null                  |
-| `updated_at` | datetime | not null                  |
-
-* `chat_id` references `direct_messages`
-* `user1_id` references `users`
-* `user2_id` references `users`
-* index on `chat_id, unique: true`
-* index on `[:user1_id, :user2_id], unique: true`
 
