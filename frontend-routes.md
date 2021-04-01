@@ -1,7 +1,7 @@
 ## frontend routes
 
 * `/`
->*  `Splash` 
+  * `Splash` 
 * `/login`
 > `SessionForm`
 * `/signup`
