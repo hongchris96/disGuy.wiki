@@ -3,17 +3,17 @@
 * `/`
   * `Splash` 
 * `/login`
-> `SessionForm`
+  * `SessionForm`
 * `/signup`
-> `SessionForm`
+  * `SessionForm`
 
 * `/users/:userId`
-> `ProfileComponent`
+  * `ProfileComponent`
 
 * `/users/:directMessageId`
-> `DirectMessageComponent`
+  * `DirectMessageComponent`
 
 * `/servers/:serverId`
-> `ServerComponent`
+  * `ServerComponent`
 * `/servers/:serverId/textChannelId`
-> `TextChannelComponent`
+  * `TextChannelComponent`
