@@ -1,28 +1,32 @@
-## frontend routes
+## Frontend Routes
 
 * `/`
   * `Splash` 
 * `/login`
   * `SessionForm`
 * `/signup`
-  * `SessionForm`
+  * `NewUserForm`
 
 * `/users/:userId`
   * `ProfileComponent`
 
-* `/users/:directMessageId`
-  * `DirectMessageComponents`
-  * `DirectMessageForm`
-  * `DirectMessageShow`
-  * `ServerComponent`
+* `/users/directMessages`
+  * `DirectMessageList`
+    * `DirectMessageListItem`
+      * `DirectMessageForm`
+      * `DirectMessageShow`
+  * `ServerList`
   * `UserShow`
 
+* `/servers`
+  * `ServerList`
+    * `ServerListItem`
+  * `UserNav`
+
 * `/servers/:serverId`
-  * `ServerComponent`
-  * `UserShow`
-* `/servers/:serverId/textChannelId`
-  * `TextChannelComponent`
-  * `ServerComponent`
-  * `TextChannelMessageForm`
-  * `TextChannelMessageShow`
-  * `UserShow`
+  * `TextChannelList`
+    * `TextChannelListItem`
+      * `TextChannelMessageForm`
+      * `TextChannelMessageShow`
+  * `ServerList`
+  * `UserNav``
