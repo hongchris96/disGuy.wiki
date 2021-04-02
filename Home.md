@@ -8,3 +8,4 @@ Welcome to the disGuy wiki!
 * [Schema](https://github.com/hongchris96/disGuy/wiki/Schema)
 * [Sample State](https://github.com/hongchris96/disGuy/wiki/Sample-State)
 * [frontend routes](https://github.com/hongchris96/disGuy/wiki/frontend-routes)
+* [backend routes](https://github.com/hongchris96/disGuy/wiki/backend-routes)
