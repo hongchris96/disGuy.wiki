@@ -46,6 +46,6 @@
 * `PATCH /api/textChannelMessages/:id` - update message info
 * `DELETE /api/textChannelMessages/:id` - delete a message
 
-### `sessionServers`
+### `serverMembers`
 * `POST /api/sessionServers/:id` - join a new server
 * `DELETE /api/sessionServers/:id` - leave server
