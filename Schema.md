@@ -105,19 +105,6 @@
 * `member_id` references `users`
 * index on `[:server_id, :member_id], unique: true`
 
-# `text_channel_users`
-
-| column name       | datatype | details               |
-|-------------------|----------|-----------------------|
-| `id`              | integer  | not null, primary key |
-| `text_channel_id` | integer  | not null, indexed     |
-| `user_id`         | integer  | not null, indexed     |
-| `created_at`      | datetime | not null              |
-| `updated_at`      | datetime | not null              |
-
-* `text_channel_id` references `text_channels`
-* `user_id` references `users`
-* index on `[:text_channel_id, :user_id], unique: true`
 
 
 
