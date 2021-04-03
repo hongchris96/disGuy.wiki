@@ -15,7 +15,7 @@
     * `ServersListItem`
   * `UserNavBar`
 
-* `servers/users/directMessages`
+* `/servers/users/directMessages`
   * `DirectMessagesList`
     * `DirectMessagesListItem`
       * `DirectMessageForm`
