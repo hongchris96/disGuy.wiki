@@ -10,28 +10,23 @@
 * `/users/:userId`
   * `ProfileComponent`
 
-* `/users/directMessages`
-  * `DirectMessagesList`
-    * `DirectMessagesListItem`
-      * `DirectMessagesComponent`
-      * `DirectMessageForm`
-      * `DirectMessageShow`
-  * `ServersList`
-  * `UsersList`
-    * `UsersListItem`
-
 * `/servers`
   * `ServersList`
     * `ServersListItem`
   * `UserNavBar`
 
-* `/servers/:serverId`
+* `servers/users/directMessages`
+  * `DirectMessagesList`
+    * `DirectMessagesListItem`
+      * `DirectMessageForm`
+      * `DirectMessageShow`
+  * `UsersList`
+    * `UsersListItem`
+
+* `/servers/:serverId/:textChannelId`
   * `TextChannelsList`
     * `TextChannelsListItem`
-      * `TextChannelMessagesComponent`
       * `TextChannelMessageForm`
       * `TextChannelMessageShow`
-  * `ServersList`
-  * `UserNavBar`
   * `UsersList`
     * `UsersListItem`
