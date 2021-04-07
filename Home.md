@@ -2,7 +2,7 @@ Welcome to the disGuy wiki!
 
 # disGuy Design Documents
 
-[disGuy Live](https://github.com/hongchris96/disGuy/wiki/)
+[disGuy Live](https://disguy.herokuapp.com/#/)
 
 * [MVP List](https://github.com/hongchris96/disGuy/wiki/MVP-List)
 * [Schema](https://github.com/hongchris96/disGuy/wiki/Schema)
